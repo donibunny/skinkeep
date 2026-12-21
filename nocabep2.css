@@ -119,14 +119,13 @@
   border:1px solid color-mix(in srgb,var(--bc) 55%,var(--border));
   background:color-mix(in srgb,var(--bc) 12%,var(--g2));
 }
-.busqueda .bs-ic::before{ 
-  content:"";
-  width:15px;height:15px;
-  background:var(--bc);
-  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='6.500'/%3E%3Cpath d='M16 16l4.500 4.500'/%3E%3C/svg%3E") center/contain no-repeat;
-          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='6.500'/%3E%3Cpath d='M16 16l4.500 4.500'/%3E%3C/svg%3E") center/contain no-repeat;
+.busqueda .bs-ic::before {
+    content: "\F52A";
+    font-family: "bootstrap-icons";
+    font-size: 15px;
+    line-height: 1;
+    color: var(--bc);
 }
- 
 
 .busqueda .bs-title{
   font:italic 500 40px/1.1 var(--bs-serif);
@@ -137,7 +136,6 @@
   color:var(--l3);
   font-size:13px;line-height:1.8;
 }
- 
 
 .busqueda .bs-sep{display:flex;align-items:center;gap:12px;}
 .busqueda .bs-sep::before,.busqueda .bs-sep::after{content:"";flex:1;height:1px}

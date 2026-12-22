@@ -1091,12 +1091,14 @@ a.mentiontag:hover,
   color:var(--c);
   transition:box-shadow .25s,border-color .25s;
 }
-.baul .bl-ic::before{
-  content:"";
-  width:15px;height:15px;
-  background:currentColor;
-  -webkit-mask:var(--ico) center/contain no-repeat;
-          mask:var(--ico) center/contain no-repeat;
+.baul .bl-ic::before {
+    content: var(--ico);
+    font-family: "bootstrap-icons";
+    font-size: 15px;
+    line-height: 1;
+    background: none;
+    -webkit-mask: none;
+    mask: none;
 }
 .baul .bl-item.abandonado .bl-ic{border-style:dashed}
 .baul .bl-item.abierto .bl-ic{box-shadow:0 0 14px color-mix(in srgb,var(--bc) 35%,transparent)}

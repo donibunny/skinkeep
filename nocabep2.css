@@ -413,10 +413,12 @@
   border-radius:50%;
   background:linear-gradient(135deg,var(--pc),var(--pc2));
 }
-.tc-bag::before,.tc-fab .tc-bag::before{
-  content:"";width:17px;height:17px;background:#fff;
-  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2'/%3E%3C/svg%3E") center/contain no-repeat;
-          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2'/%3E%3C/svg%3E") center/contain no-repeat;
+.tc-bag::before, .tc-fab .tc-bag::before {
+    content: "\F174";
+    font-family: "bootstrap-icons";
+    font-size: 17px;
+    line-height: 1;
+    color: #fff;
 }
 .tc-fab .tc-n{
   position:absolute;top:-4px;right:-6px;

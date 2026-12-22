@@ -143,7 +143,6 @@
 .busqueda .bs-sep::after{background:linear-gradient(90deg,var(--bs-line),transparent)}
 .busqueda .bs-sep i{
   width:9px;height:12px;
-  background:var(--bc);
   filter:drop-shadow(0 0 4px var(--bc));
 }
  

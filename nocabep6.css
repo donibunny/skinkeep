@@ -1070,10 +1070,17 @@ a.mentiontag:hover,
 .baul .bl-item.cerrado{--c:var(--l3)}
 .baul .bl-item.abandonado{--c:var(--l2)}
  
-.baul .bl-item.abierto{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='11' width='14' height='9' rx='2'/%3E%3Cpath d='M8 11V8a4 4 0 0 1 7.500-2'/%3E%3C/svg%3E")}
-.baul .bl-item.cerrado{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='11' width='14' height='9' rx='2'/%3E%3Cpath d='M8 11V8a4 4 0 0 1 8 0v3'/%3E%3C/svg%3E")}
-.baul .bl-item.abandonado{--ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 20V10a6 6 0 0 1 12 0v10l-2-1.500-2 1.500-2-1.500-2 1.500-2-1.500zM10 11h.01M14 11h.01'/%3E%3C/svg%3E")}
- 
+.baul .bl-item.abierto {
+    --ico: "\F4A1";
+}
+
+.baul .bl-item.cerrado {
+    --ico: "\F47B";
+}
+
+.baul .bl-item.abandonado {
+    --ico: "\F322";
+}
 .baul .bl-ic{
   position:relative;z-index:1;
   display:grid;place-items:center;

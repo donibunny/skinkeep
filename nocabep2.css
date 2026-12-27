@@ -633,6 +633,9 @@
   font:300 12px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;
   text-align:left;
 }
+.miticketdecompra.miticketdecompra *{box-sizing:border-box}
+.miticketdecompra.miticketdecompra > br,
+.miticketdecompra.miticketdecompra .tk-regalo > br{display:none}
 
 .miticketdecompra.miticketdecompra::before{
   content:"Tu pedido";
@@ -641,20 +644,18 @@
 }
 
 .miticketdecompra.miticketdecompra .tk-regalo{
-  display:grid;grid-template-columns:120px minmax(0,1fr);
-  grid-template-rows:auto auto 1fr;
-  column-gap:18px;align-content:start;
-  padding:0 0 20px;margin:0 0 20px;
+  position:relative;
+  padding:0 0 20px 96px;margin:0 0 20px;
   border-bottom:1px solid var(--border);
 }
 
 .miticketdecompra.miticketdecompra .tk-foto{
-  grid-column:1;grid-row:1 / 4;
+  position:absolute;left:0;top:0;
+  box-sizing:border-box;width:80px;height:80px;padding:10px;
   display:flex;align-items:center;justify-content:center;
-  width:120px;height:120px;padding:14px;
-  border:1px solid var(--pj);border-radius:14px;
+  border:1px solid var(--pj);border-radius:12px;
   outline:1px solid color-mix(in srgb,var(--pj) 40%,transparent);
-  outline-offset:-6px;
+  outline-offset:-5px;
   background:radial-gradient(circle at 100% 0,color-mix(in srgb,var(--pj) 35%,transparent),transparent 70%);
 }
 .miticketdecompra.miticketdecompra .tk-foto img{
@@ -665,25 +666,26 @@
 .miticketdecompra.miticketdecompra b span{margin-right:6px;color:var(--l3)}
 
 .miticketdecompra.miticketdecompra .tk-nombre{
-  grid-column:2;
   font:italic 500 21px/1.3 'Playfair Display',Georgia,serif;
 }
 .miticketdecompra.miticketdecompra .tk-valor{
-  grid-column:2;
   color:var(--pj);
   font:italic 500 18px/1.5 'Playfair Display',Georgia,serif;
 }
+.miticketdecompra.miticketdecompra .tk-nombre span,
+.miticketdecompra.miticketdecompra .tk-valor span,
+.miticketdecompra.miticketdecompra .tk-dedi span{display:none}
 
-.miticketdecompra.miticketdecompra .tk-para{grid-column:2;margin-top:6px}
+.miticketdecompra.miticketdecompra .tk-para{margin-top:6px}
 
 .miticketdecompra.miticketdecompra .tk-dedi{
-  grid-column:1 / -1;margin-top:14px;padding-left:12px;
+  margin:14px 0 0 -96px;padding-left:12px;
   border-left:2px solid var(--pj);
   color:var(--l3);
 }
 
 .miticketdecompra.miticketdecompra dl.codebox{
-  grid-column:1 / -1;min-width:0;margin:14px 0 0;padding:0;
+  margin:14px 0 0 -96px;padding:0;
   border:1px solid var(--border);border-radius:12px;
   background:var(--g2);
 }
